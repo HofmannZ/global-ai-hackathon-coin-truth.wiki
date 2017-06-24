@@ -1,6 +1,6 @@
-Posts Sentiment
-Amount of characters
+* Posts Sentiment
+* Amount of characters
 
 User Credibility
-Avatar
-Total amount of posts
+* Avatar
+* Total amount of posts
